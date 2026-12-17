@@ -1,7 +1,6 @@
 // Data akun (array berisi objek)
 const dataUser = [
     { username: "erika", password: "12345", nama: "Erika" },
-    { username: "dosen", password: "dosen123", nama: "Bapak/Ibu Dosen" }
 ];
 
 // Mengambil DOM
